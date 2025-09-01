@@ -1,0 +1,21 @@
+{
+  "name": "tahdik-backend",
+  "version": "1.0.0",
+  "description": "A Web backend for restaurant project",
+  "license": "MIT",
+  "author": "Akbar Rezaie",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "cross-env NODE_ENV=production node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "cross-env": "^10.0.0",
+    "nodemon": "^3.1.10"
+  }
+}
